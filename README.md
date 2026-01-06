@@ -6,7 +6,7 @@ AI修正自用 一个将aniopen新番剧全部转成strm
 
 目录/root/strm 执行会先跑一次 后面定时50分钟 
 
-感谢大佬借鉴
+感谢 Kaery40大佬 开发借鉴
 
 <div align="center">
 	<img src="./1.png">
